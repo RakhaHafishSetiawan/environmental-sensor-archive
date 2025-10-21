@@ -84,3 +84,11 @@ See the [LICENSE](./LICENSE) file for full terms.
 
 If you use or adapt this project in your institution, please cite:
 Automatic Humidity Monitoring System for Archive Preservation: Integration of Arduino with ISO 11799:2016 Standard. (2025). Knowledge Garden: International Journal of Library Studies, 3(1), 83-96. https://doi.org/10.21776/ub.knowledgegarden.2025.3.1.30
+
+### Industrial Design (Patents Pending - )
+
+The device’s physical layout, including LED, buzzer, and LCD placement, was developed as an industrial design prior to publication.  
+For legal reasons, detailed design schematics are patented and **not included** in this repository.  
+
+The open-source Arduino code and wiring instructions are fully functional and can be used with alternative, community-adaptable layouts.
+
