@@ -1,6 +1,4 @@
 # Archive Humidity Monitor – Minimal Edition  
-*A simple, low-cost humidity alert system for archival preservation based on ISO 11799:2016*
-
 ---
 
 ## Overview
