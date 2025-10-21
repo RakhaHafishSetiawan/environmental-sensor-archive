@@ -53,7 +53,7 @@ When humidity levels deviate from the recommended range (based on ISO 11799:2016
 
 ---
 
-## 🧾 ISO 11799:2016 Reference
+## ISO 11799:2016 Reference
 
 This system was designed with reference to **ISO 11799:2016 – Information and documentation — Document storage requirements for archive and library materials.**  
 While simplified, it helps maintain humidity levels within recommended ranges for paper preservation and promotes environmental monitoring aligned with international best practices.
@@ -80,7 +80,7 @@ See the [LICENSE](./LICENSE) file for full terms.
 
 ---
 
-## 🧭 Citation
+## Citation
 
 If you use or adapt this project in your institution, please cite:
 Automatic Humidity Monitoring System for Archive Preservation: Integration of Arduino with ISO 11799:2016 Standard. (2025). Knowledge Garden: International Journal of Library Studies, 3(1), 83-96. https://doi.org/10.21776/ub.knowledgegarden.2025.3.1.30
