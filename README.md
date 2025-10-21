@@ -4,7 +4,7 @@
 ## Overview
 
 This project implements a **basic humidity monitoring system** designed to support the **preservation of paper-based archives** in environments with limited resources.  
-It was developed (with love) as part of the research project:
+It was developed as part of the research project:
 
 > **Setiawan, R.H., Shobaruddin, M., & Putra, E. (2025).**  
 > *Automatic Humidity Monitoring System for Archive Preservation: Integration of Arduino with ISO 11799:2016 Standard.*  
